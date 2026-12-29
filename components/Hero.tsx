@@ -1,7 +1,10 @@
 import Image from 'next/image'
+import { preload } from 'react-dom'
 import { ArrowDownIcon, CalendarDaysIcon, ClockIcon, MapPinIcon, BanknotesIcon } from '@heroicons/react/24/outline'
 
 export function Hero() {
+  preload('/leitor.webp', { as: 'image' })
+
   return (
     <section className="wrap">
       <div className="hero">
@@ -18,7 +21,15 @@ export function Hero() {
             Inscreva-se <ArrowDownIcon />
           </a>
         </div>
-        <Image className="reader" src="/leitor.webp" alt="Leitor flutuando sobre um livro aberto, ao lado de outros livros e uma xícara de café" width={1536} height={1024} preload unoptimized />
+        <svg className="reader" viewBox="0 0 1536 1024" role="img" aria-label="Leitor flutuando sobre um livro aberto, ao lado de outros livros e uma xícara de café">
+          <defs>
+            <filter id="reader-ink" colorInterpolationFilters="sRGB" x="0" y="0" width="100%" height="100%">
+              {/* Map light paper to zero opacity while preserving the ink grain. */}
+              <feColorMatrix values="0 0 0 0 0.025  0 0 0 0 0.016  0 0 0 0 0.012  -0.22 -0.75 -0.08 0 1.02" />
+            </filter>
+          </defs>
+          <image href="/leitor.webp" width="1536" height="1024" filter="url(#reader-ink)" />
+        </svg>
       </div>
       <ul className="facts">
         <li>
