@@ -88,6 +88,8 @@ body {
   }
 }
 .hero {
+  isolation: isolate;
+  background-color: var(--paper);
   display: grid;
   grid-template-columns: 43% 57%;
   align-items: center;
