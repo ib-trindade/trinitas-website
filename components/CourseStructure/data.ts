@@ -12,11 +12,11 @@ export const courseStructureData = [
   {
     year: '03',
     subject: 'Teologia bíblica e histórica',
-    description: 'História da Teologia Cristã, Teologia Bíblica do Novo Testamento, Teologia Sistemática II e Ética II'
+    description: 'História da Igreja, Teologia Bíblica do Novo Testamento, Teologia Sistemática II e Ética II'
   },
   {
     year: '04',
     subject: 'Livros bíblicos',
-    description: 'Pentateuco, Salmos, Evangelhos e Atos e Romanos'
+    description: 'Aconselhamento Bíblico, Romanos e Mundo contemporâneo'
   }
 ]

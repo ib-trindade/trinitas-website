@@ -5,7 +5,7 @@ export const FAQData = [
   },
   {
     question: 'O que está incluído no valor de cada encontro?',
-    answer: 'Os R$ 99 por encontro incluem as aulas, o material de apoio, o almoço e três coffee breaks. O valor é o mesmo para as duas turmas.'
+    answer: 'Os R$ 99 por encontro incluem as aulas, o material de apoio, o almoço e dois coffee breaks. O valor é o mesmo para as duas turmas.'
   },
   {
     question: 'Há bolsas de estudo?',
