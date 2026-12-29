@@ -1,13 +1,42 @@
-import { CourseCalendar } from './CourseCalendar'
-import { calendarData } from './data'
+import { courses, dates } from './data'
+
+const month = new Intl.DateTimeFormat('pt-BR', { month: 'short', timeZone: 'UTC' })
 
 export function Calendar() {
   return (
-    <section id="calendario" className="mx-auto flex max-w-screen-xl flex-col gap-16 px-10 py-28">
-      <h2 className="text-5xl font-bold md:text-7xl">Calendário 2026</h2>
-      {calendarData.map((courseCalendar, index) => (
-        <CourseCalendar key={index} {...courseCalendar} />
-      ))}
+    <section id="calendario" className="schedule block-space">
+      <div className="wrap">
+        <div className="section-head">
+          <h2>
+            Calendário <em>2027</em>
+          </h2>
+          <p>As duas turmas têm aulas nos mesmos sábados, das 9h às 16h, em Atibaia.</p>
+        </div>
+        <div className="line labels" aria-hidden="true">
+          <span>Encontros</span>
+          {courses.map(({ name }) => (
+            <span key={name}>{name}</span>
+          ))}
+        </div>
+        {dates.map((days, index) => (
+          <article key={days[0]} className="line">
+            <h3>
+              {days.map((day) => (
+                <time key={day} dateTime={day}>
+                  {day.slice(-2)} <span>{month.format(new Date(day)).replace('.', '')}</span>
+                </time>
+              ))}
+            </h3>
+            {courses.map(({ name, subjects }) => (
+              <div key={name}>
+                <span className="labels">{name}</span>
+                <p>{subjects[index].title}</p>
+                <span>{subjects[index].teacher}</span>
+              </div>
+            ))}
+          </article>
+        ))}
+      </div>
     </section>
   )
 }

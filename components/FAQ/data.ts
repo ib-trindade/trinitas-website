@@ -1,20 +1,18 @@
-const FAQData = [
+export const FAQData = [
   {
-    question: 'Quem?',
-    answer: 'Pode se matricular qualquer cristão evangélico interessado em aprender sobre as Escrituras e a teologia evangélica.'
+    question: 'Onde acontecem as aulas?',
+    answer: 'Os encontros são presenciais na Rua Sueli Aparecida Leite Nogueira, 569, Ribeirão dos Porcos, Atibaia – SP.'
   },
   {
-    question: 'Quando?',
-    answer: 'São 09 a 10 sábados por ano (1 sábado por mês) – das 09 às 17hs. O almoço será servido no local e está incluído no valor. Haverá também 4 coffee breaks ao longo do dia (inclusos no valor)!'
+    question: 'O que está incluído no valor de cada encontro?',
+    answer: 'Os R$ 99 por encontro incluem as aulas, o material de apoio, o almoço e três coffee breaks. O valor é o mesmo para as duas turmas.'
   },
   {
-    question: 'Onde?',
-    answer: 'O curso Trinitas é 100% presencial. Estamos localizados na Rua Sueli Aparecida Leite Nogueira, 569 - Ribeirão dos Porcos, Atibaia - SP. Oferecemos toda estrutura de ensino - com cadeiras, mídia e material de apoio!'
+    question: 'Há bolsas de estudo?',
+    answer: 'Sim. Há um número limitado de bolsas parciais e integrais. Consulte a disponibilidade pelo WhatsApp.'
   },
   {
-    question: 'Quanto?',
-    answer: '10x R$ 99,00 - já estão incluídas as aulas, o almoço, os coffee breaks e o material de apoio!\nCaso necessário, temos ofertas limitadas de bolsa de estudos (parcial ou integral)'
+    question: 'Como faço minha inscrição?',
+    answer: 'Escolha a turma e preencha o formulário correspondente. Cada turma tem um formulário próprio.'
   }
 ]
-
-export { FAQData }
