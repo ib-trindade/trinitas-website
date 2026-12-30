@@ -132,6 +132,7 @@ h1 {
 .reader {
   width: 100%;
   height: auto;
+  clip-path: inset(1px);
 }
 .facts {
   justify-content: space-between;
