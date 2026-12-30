@@ -422,7 +422,7 @@ details p {
   font-weight: 500;
 }
 .enrollment {
-  border-block: 1px solid var(--rule);
+  border-block-end: 1px solid var(--rule);
   text-align: center;
 }
 .enrollment h2 {
